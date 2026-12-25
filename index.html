@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Merry Christmas, sheryl</title>
+<meta name="claude:search" content="A cheeky Christmas love note written by a developer, styled as a terminal session on a pine-green page with falling snow. It shows a git log, a mini terminal with tappable commands like hug and compliment, hearts that pop wherever you tap, a bug report that will never be fixed, a code block of reasons, and a pull request to merge Christmas plans with an Approve button and a Request changes button that runs away. A playful romantic greeting card for a partner.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: one narrow column, a terminal session that reads top to bottom and ends in a pull request. Single theme on purpose. */
+:root{
+  --pine:#0f2a22; --panel:#16382d; --line:#28574a;
+  --cream:#f3ead7; --muted:#93b3a5; --berry:#ef5a6f; --gold:#ecbd55;
+  --display:"DM Serif Display",Georgia,serif;
+  --mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--pine);color:var(--cream);font:400 15px/1.7 var(--mono);padding:32px 16px 64px}
+main{max-width:640px;margin:0 auto;display:flex;flex-direction:column;gap:28px;position:relative;z-index:1}
+#snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
+.c{color:var(--muted)} .g{color:var(--gold)} .b{color:var(--berry)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<canvas id="snow" aria-hidden="true"></canvas>
+<main>
+
+<style>
+.term{background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.bar{display:flex;align-items:center;gap:7px;padding:10px 14px;border-bottom:1px solid var(--line);font-size:12px;color:var(--muted)}
+.bar i{width:10px;height:10px;border-radius:50%;background:var(--berry)}
+.bar i:nth-child(2){background:var(--gold)} .bar i:nth-child(3){background:#5fbf8f}
+.bar span{margin-left:8px}
+.term pre{margin:0;padding:16px;font:inherit;white-space:pre-wrap;word-break:break-word}
+.cursor{display:inline-block;width:.6em;height:1.1em;background:var(--gold);vertical-align:text-bottom;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+</style>
+<section class="term" aria-label="Terminal">
+  <div class="bar"><i></i><i></i><i></i><span>~/heart on main</span></div>
+<pre><span class="c">$</span> git log --oneline -3
+<span class="g">d4e5f6a</span> feat: fell for <span class="her">sheryl</span> <span class="c">(no rollback plan)</span>
+<span class="g">a1b2c3d</span> fix: stopped pretending I wasn't staring
+<span class="g">0c7a25e</span> chore: cleared my whole schedule for her
+
+<span class="c">$</span> ./christmas.sh --for "<span class="her">sheryl</span>"<span class="cursor"></span></pre>
+</section>
+
+<style>
+.hello h1{font:400 clamp(44px,13vw,84px)/1 var(--display);margin:0;text-wrap:balance}
+.hello h1 em{color:var(--berry)}
+.hello p{margin:14px 0 0;color:var(--muted);max-width:46ch}
+</style>
+<section class="hello">
+  <h1>Merry Christmas, <em class="her">sheryl</em>.</h1>
+  <p>I could have bought a card. I wrote you a website instead, which is the nerd version of a love letter.</p>
+</section>
+
+<style>
+.issue{border:1px solid var(--line);border-left:4px solid var(--berry);border-radius:10px;padding:18px}
+.issue h2{font:600 16px/1.4 var(--mono);margin:0 0 10px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.tags span{font-size:12px;padding:2px 10px;border-radius:99px;border:1px solid currentColor}
+.issue ol{margin:0;padding-left:22px}
+.issue p{margin:12px 0 0}
+</style>
+<section class="issue">
+  <h2><span class="c">Issue #1225</span> Can't stop thinking about <span class="her">sheryl</span></h2>
+  <div class="tags"><span class="b">severity: critical</span><span class="g">status: won't fix</span></div>
+  <div class="c">Steps to reproduce</div>
+  <ol>
+    <li>You smile.</li>
+    <li>That's the whole bug.</li>
+  </ol>
+  <p><span class="c">Workaround:</span> none. I tried turning my heart off and on again.</p>
+</section>
+
+<style>
+.code{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;margin:0;font:inherit;overflow-x:auto}
+</style>
+<pre class="code"><span class="b">const</span> you = {
+  smile: <span class="g">"ships straight to production"</span>,
+  laugh: <span class="g">"my favourite sound in any runtime"</span>,
+  uptimeInMyHead: <span class="g">"99.99%"</span>, <span class="c">// the 0.01% is sleep</span>
+  bugs: <span class="b">null</span>, <span class="c">// checked twice, like Santa</span>
+};
+
+<span class="b">while</span> (alive) love(you); <span class="c">// no break statement</span></pre>
+
+<style>
+.play h2{font:400 26px/1.2 var(--display);margin:0 0 4px}
+.play>p{margin:0 0 14px;color:var(--muted);font-size:13px}
+.cmds{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.cmds button{font:600 13px var(--mono);padding:9px 13px;border-radius:8px;cursor:pointer;border:1px solid var(--gold);background:transparent;color:var(--gold)}
+.cmds button:hover{background:var(--gold);color:var(--pine)}
+#out{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:0;font:inherit;white-space:pre-wrap;min-height:5.4em;max-height:15em;overflow-y:auto}
+</style>
+<section class="play">
+  <h2>Your turn. Run something.</h2>
+  <p>Tap a command. Tap anywhere else on the page too and see what happens.</p>
+  <div class="cmds">
+    <button type="button" data-cmd="hug">hug --tight</button>
+    <button type="button" data-cmd="compliment">compliment --random</button>
+    <button type="button" data-cmd="kiss">sudo kiss</button>
+    <button type="button" data-cmd="why">why --do-you-love-me</button>
+    <button type="button" data-cmd="exit">exit</button>
+  </div>
+  <pre id="out" aria-live="polite"><span class="c">$</span> ping <span class="her">sheryl</span>
+<span class="g">reply from my heart: time=0ms, always online</span></pre>
+</section>
+
+<style>
+.pr{border:1px solid var(--line);border-radius:10px;padding:20px}
+.pr h2{font:400 30px/1.15 var(--display);margin:0 0 6px;text-wrap:balance}
+.pr .meta{color:var(--muted);font-size:13px;margin-bottom:18px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;min-height:110px;align-items:flex-start}
+.actions button{font:600 14px var(--mono);padding:12px 18px;border-radius:8px;cursor:pointer;border:1px solid var(--line);background:transparent;color:var(--cream);transition:transform .18s ease}
+#yes{background:var(--berry);border-color:var(--berry);color:#1b0a0d}
+#yes:hover{filter:brightness(1.1)}
+#merged{display:none;margin:0;font:400 26px/1.25 var(--display);color:var(--gold)}
+.pr.done .actions{display:none} .pr.done #merged{display:block}
+footer{color:var(--muted);font-size:12px}
+</style>
+<section class="pr">
+  <h2>Pull request: merge my Christmas with yours</h2>
+  <div class="meta">tony wants to merge 1 heart into <span class="her">sheryl</span>:main · no conflicts</div>
+  <div class="actions">
+    <button id="yes" type="button">Approve &amp; merge</button>
+    <button id="no" type="button">Request changes</button>
+  </div>
+  <p id="merged" role="status">Merged. Zero conflicts, one very happy dev. I love you, <span class="her">sheryl</span>, always.</p>
+</section>
+
+<footer>Built with love, caffeine and zero unit tests · 25 Dec 2026</footer>
+</main>
+
+<script>
+// ✏️ Edit her name here. That's the only change you need.
+const HER = "sheryl";
+
+document.querySelectorAll(".her").forEach(e => e.textContent = HER);
+document.title = "Merry Christmas, " + HER;
+
+const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+// The "Request changes" button refuses to be clicked.
+const no = document.getElementById("no"), yes = document.getElementById("yes"), pr = document.querySelector(".pr");
+const excuses = ["Nice try", "403 Forbidden", "Button deprecated", "Permission denied", "Not in this sprint", "Just approve it 😌"];
+let tries = 0;
+function dodge(e){
+  if (e) e.preventDefault();
+  const room = Math.max(40, Math.min(150, (pr.clientWidth - no.offsetWidth) / 2));
+  const x = (Math.random() * 2 - 1) * room, y = Math.random() * 60;
+  no.style.transform = `translate(${x}px, ${y}px)`;
+  no.textContent = excuses[tries++ % excuses.length];
+}
+no.addEventListener("pointerenter", e => { if (e.pointerType === "mouse") dodge(); });
+no.addEventListener("pointerdown", dodge);
+no.addEventListener("click", () => { no.textContent = "Changes requested: more hugs. Approved anyway."; merge(); });
+yes.addEventListener("click", merge);
+
+let hearts = [];
+function burst(x, y, n, power){
+  if (calm) return;
+  for (let i = 0; i < n; i++) hearts.push({ x, y, vx: (Math.random() - .5) * power, vy: -Math.random() * power - 2, s: 12 + Math.random() * 16, life: 1 });
+}
+function merge(){
+  pr.classList.add("done");
+  burst(innerWidth / 2, innerHeight * .7, 70, 13);
+}
+
+// Tap anywhere: hearts.
+addEventListener("pointerdown", e => burst(e.clientX, e.clientY, 6, 6));
+
+// Her terminal.
+const out = document.getElementById("out");
+const pick = a => a[Math.floor(Math.random() * a.length)];
+let exits = 0;
+const replies = {
+  hug: () => pick(["(づ｡◕‿‿◕｡)づ  hug delivered. Holding for 20 seconds minimum.", "Wrapping you up... 100%. No timeout set on this one.", "Hug queued. In-person delivery strongly preferred."]),
+  compliment: () => pick([
+    "You're the only notification I never mute.",
+    "You're prettier than a green CI pipeline, and I love a green pipeline.",
+    "If you were a function, you'd be pure. No bad side effects.",
+    "You make my heart skip like a for-loop with i += 2.",
+    "You're my favourite tab, and I never close you.",
+    "Stack Overflow has no answer for how good you look.",
+    "You're the semicolon my life was missing."
+  ]),
+  kiss: () => pick(["[sudo] password for " + HER + ": ********\nAccess granted. 😘", "Root privileges confirmed. Kiss deployed to production.", "Mwah. Exit code 0."]),
+  why: () => pick(["Too many results. Showing 1 of ∞: because you're you.", "Error: list too long to print. Short version: everything.", "Because life before you was a dev build. This is the release."]),
+  exit: () => ["Nope. You can't exit. You're stuck with me.", "exit: command disabled by tony", "Still here. Try `hug --tight` instead.", "Okay, real answer: there is no exit from this heart."][exits++ % 4]
+};
+document.querySelectorAll(".cmds button").forEach(b => b.addEventListener("click", () => {
+  const line = document.createElement("span");
+  line.innerHTML = '\n\n<span class="c">$</span> ' + b.textContent + '\n<span class="g"></span>';
+  line.lastChild.textContent = replies[b.dataset.cmd]();
+  out.append(line);
+  out.scrollTop = out.scrollHeight;
+}));
+
+// Snow (and hearts after the merge).
+const cv = document.getElementById("snow"), ctx = cv.getContext("2d");
+let flakes = [];
+function size(){
+  cv.width = innerWidth; cv.height = innerHeight;
+  flakes = Array.from({ length: Math.min(90, innerWidth / 9) }, () => ({ x: Math.random() * innerWidth, y: Math.random() * innerHeight, r: 1 + Math.random() * 2.2, v: .3 + Math.random() * .9, d: Math.random() * 6 }));
+}
+function frame(t){
+  ctx.clearRect(0, 0, cv.width, cv.height);
+  ctx.fillStyle = "rgba(243,234,215,.55)";
+  for (const f of flakes){
+    if (!calm){ f.y += f.v; f.x += Math.sin(t / 1400 + f.d) * .3; if (f.y > cv.height) { f.y = -4; f.x = Math.random() * cv.width; } }
+    ctx.beginPath(); ctx.arc(f.x, f.y, f.r, 0, 7); ctx.fill();
+  }
+  hearts = hearts.filter(h => h.life > 0);
+  for (const h of hearts){
+    h.x += h.vx; h.y += h.vy; h.vy += .25; h.life -= .008;
+    ctx.globalAlpha = Math.max(h.life, 0); ctx.font = h.s + "px serif"; ctx.fillStyle = "#ef5a6f"; ctx.fillText("♥", h.x, h.y); ctx.globalAlpha = 1;
+  }
+  if (!calm) requestAnimationFrame(frame);
+}
+addEventListener("resize", size); size(); requestAnimationFrame(frame);
+</script>
+</body>
+</html>
